@@ -1,0 +1,42 @@
+[
+  {
+    "post_type": "show",
+    "post_title": "Nebula Frontier",
+    "post_status": "publish",
+    "post_content": "A crew ventures beyond mapped galaxies to uncover a hidden civilization.",
+    "meta": {
+      "show_rating": "8.8",
+      "show_duration": "54m",
+      "show_release_date": "2026-02-15",
+      "show_language": "English",
+      "show_ott_platform": "PrimeFlow",
+      "show_trailer_url": "https://example.com/trailers/nebula-frontier"
+    },
+    "taxonomies": {
+      "genre": ["Sci-Fi", "Adventure"],
+      "language": ["English"],
+      "country": ["USA"],
+      "year": ["2026"]
+    }
+  },
+  {
+    "post_type": "movie",
+    "post_title": "Shadow District",
+    "post_status": "publish",
+    "post_content": "A detective follows encrypted clues in a neon-lit cyber city.",
+    "meta": {
+      "show_rating": "8.1",
+      "show_duration": "2h 06m",
+      "show_release_date": "2025-11-04",
+      "show_language": "English",
+      "show_ott_platform": "StreamPlus",
+      "show_trailer_url": "https://example.com/trailers/shadow-district"
+    },
+    "taxonomies": {
+      "genre": ["Crime", "Thriller"],
+      "language": ["English"],
+      "country": ["UK"],
+      "year": ["2025"]
+    }
+  }
+]

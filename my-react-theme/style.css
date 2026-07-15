@@ -1,0 +1,27 @@
+/*
+Theme Name: My React Theme
+Theme URI: https://example.com/my-react-theme
+Author: Your Team
+Author URI: https://example.com
+Description: Production-ready WordPress theme powered by React + Vite frontend.
+Version: 1.0.0
+Requires at least: 6.5
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: my-react-theme
+*/
+
+/*
+ * Base fallback styles for no-JS rendering.
+ */
+body {
+    margin: 0;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #090b10;
+    color: #f4f7ff;
+}
+
+a {
+    color: inherit;
+}
