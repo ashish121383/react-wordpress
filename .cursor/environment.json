@@ -1,0 +1,17 @@
+{
+  "name": "react-wordpress theme",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "vite-dev",
+      "command": "cd my-react-theme && npm run dev -- --host 0.0.0.0 --port 5173",
+      "description": "Vite dev server for the React frontend. Served under the theme base path at http://localhost:5173/wp-content/themes/my-react-theme/dist/"
+    }
+  ],
+  "ports": [
+    {
+      "name": "vite-dev",
+      "port": 5173
+    }
+  ]
+}
